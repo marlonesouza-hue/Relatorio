@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arquivo Confidencial #024</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         TELA 1 - INTRODUÇÃO
+    ====================================================== -->
+
+    <section id="intro" class="screen active">
+
+        <div class="scanline"></div>
+
+        <div class="intro-container">
+
+            <div class="classified">
+                ● DOCUMENTO CONFIDENCIAL
+            </div>
+
+            <div class="file-number">
+                ARQUIVO #024
+            </div>
+
+            <div class="lock">
+                🔒
+            </div>
+
+            <h1>
+                RELATÓRIO<br>
+                <span>CONFIDENCIAL</span>
+            </h1>
+
+            <div class="divider"></div>
+
+            <p class="terminal-text">
+                Duas pessoas foram vistas saindo juntas repetidamente.
+            </p>
+
+            <p class="terminal-text">
+                As autoridades ainda não sabem exatamente<br>
+                o que está acontecendo.
+            </p>
+
+            <div class="status">
+                STATUS:
+                <span>INVESTIGAÇÃO EM ANDAMENTO</span>
+            </div>
+
+            <button class="main-button" onclick="startInvestigation()">
+                INVESTIGAR
+                <span>👀</span>
+            </button>
+
+            <div class="small-warning">
+                ⚠ Acesso autorizado somente aos envolvidos.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         TELA 2 - EVIDÊNCIAS
+    ====================================================== -->
+
+    <section id="evidence" class="screen">
+
+        <div class="section-container">
+
+            <div class="section-header">
+                <span class="section-tag">ARQUIVO #024 / ETAPA 01</span>
+
+                <h2>
+                    EVIDÊNCIAS<br>
+                    <span>ENCONTRADAS</span>
+                </h2>
+
+                <p>
+                    Os investigadores encontraram alguns registros suspeitos.
+                </p>
+            </div>
+
+            <div class="evidence-area">
+
+                <div class="polaroid polaroid-1">
+                    <img src="fotos/foto1.jpg" alt="Evidência 01">
+
+                    <div class="polaroid-caption">
+                        <strong>EVIDÊNCIA #01</strong>
+                        <span>
+                            Aqui os suspeitos ainda acreditavam
+                            que era só uma saída casual.
+                        </span>
+                    </div>
+                </div>
+
+
+                <div class="polaroid polaroid-2">
+                    <img src="fotos/foto2.jpg" alt="Evidência 02">
+
+                    <div class="polaroid-caption">
+                        <strong>EVIDÊNCIA #02</strong>
+                        <span>
+                            Nível de intimidade detectado:
+                            preocupante.
+                        </span>
+                    </div>
+                </div>
+
+
+                <div class="polaroid polaroid-3">
+                    <img src="fotos/foto3.jpg" alt="Evidência 03">
+
+                    <div class="polaroid-caption">
+                        <strong>EVIDÊNCIA #03</strong>
+                        <span>
+                            Os investigadores começaram
+                            a desconfiar de alguma coisa.
+                        </span>
+                    </div>
+                </div>
+
+
+                <div class="polaroid polaroid-4">
+                    <img src="fotos/foto4.jpg" alt="Evidência 04">
+
+                    <div class="polaroid-caption">
+                        <strong>EVIDÊNCIA #04</strong>
+                        <span>
+                            Nenhum dos envolvidos apresentou
+                            sinais de arrependimento.
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="next-button" onclick="showAnalysis()">
+                PRÓXIMA EVIDÊNCIA
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         TELA 3 - ANÁLISE
+    ====================================================== -->
+
+    <section id="analysis" class="screen">
+
+        <div class="section-container analysis-container">
+
+            <div class="section-header">
+                <span class="section-tag">ARQUIVO #024 / ETAPA 02</span>
+
+                <h2>
+                    ANÁLISE DA<br>
+                    <span>SITUAÇÃO</span>
+                </h2>
+
+                <p>
+                    O sistema tentou analisar os dados disponíveis.
+                </p>
+            </div>
+
+
+            <div class="analysis-box">
+
+                <div class="analysis-item">
+
+                    <div class="analysis-label">
+                        <span>❤️ Interesse</span>
+                        <strong id="interest-value">0%</strong>
+                    </div>
+
+                    <div class="progress">
+                        <div id="interest-bar" class="progress-fill"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="analysis-item">
+
+                    <div class="analysis-label">
+                        <span>😂 Capacidade de falar besteira</span>
+                        <strong id="nonsense-value">0%</strong>
+                    </div>
+
+                    <div class="progress">
+                        <div id="nonsense-bar" class="progress-fill"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="analysis-item">
+
+                    <div class="analysis-label">
+                        <span>🤨 Chances de dar problema</span>
+                        <strong id="problem-value">0%</strong>
+                    </div>
+
+                    <div class="progress">
+                        <div id="problem-bar" class="progress-fill"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="analysis-item">
+
+                    <div class="analysis-label">
+                        <span>🧠 Bom senso</span>
+                        <strong id="sense-value">0%</strong>
+                    </div>
+
+                    <div class="progress">
+                        <div id="sense-bar" class="progress-fill"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <button id="analyze-button" class="main-button" onclick="runAnalysis()">
+                ANALISAR SITUAÇÃO
+                🔍
+            </button>
+
+
+            <div id="analysis-result" class="hidden-result">
+
+                <div class="result-icon">
+                    ⚠
+                </div>
+
+                <h3>
+                    RESULTADO INCONCLUSIVO
+                </h3>
+
+                <p>
+                    Os investigadores aparentemente também
+                    não sabem o que está acontecendo.
+                </p>
+
+                <button class="next-button" onclick="showOverthinking()">
+                    CONTINUAR
+                    →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         TELA 4 - OVERTHINKING
+    ====================================================== -->
+
+    <section id="overthinking" class="screen">
+
+        <div class="warning-container">
+
+            <div class="warning-icon">
+                ⚠
+            </div>
+
+            <span class="section-tag">
+                ALERTA DO SISTEMA
+            </span>
+
+            <h2>
+                FORAM DETECTADOS
+                <span>NÍVEIS PERIGOSOS</span>
+                DE OVERTHINKING.
+            </h2>
+
+            <div class="warning-box">
+
+                <p>
+                    O sistema recomenda:
+                </p>
+
+                <ul>
+                    <li>Continuar saindo juntos.</li>
+                    <li>Dar bastante risada.</li>
+                    <li>Não pensar demais.</li>
+                    <li>Ignorar pensamentos aleatórios.</li>
+                </ul>
+
+            </div>
+
+            <button class="main-button" onclick="showFuture()">
+                ENTENDIDO 👍
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         TELA 5 - PREVISÃO DO FUTURO
+    ====================================================== -->
+
+    <section id="future" class="screen">
+
+        <div class="future-container">
+
+            <span class="section-tag">
+                ARQUIVO #024 / PREVISÃO
+            </span>
+
+            <h2>
+                🔮 PREVISÃO<br>
+                <span>DO FUTURO</span>
+            </h2>
+
+            <p>
+                O sistema possui informações insuficientes.
+            </p>
+
+            <button id="future-button" class="main-button" onclick="calculateFuture()">
+                CALCULAR PRÓXIMO EPISÓDIO
+                🔮
+            </button>
+
+
+            <div id="loading" class="loading hidden">
+
+                <div class="loading-text">
+                    ANALISANDO DADOS...
+                </div>
+
+                <div class="loading-bar">
+                    <div></div>
+                </div>
+
+                <div class="loading-text">
+                    CONSULTANDO ESPECIALISTAS...
+                </div>
+
+                <div class="loading-bar">
+                    <div></div>
+                </div>
+
+                <div class="loading-text">
+                    IGNORANDO COMPLETAMENTE A CIÊNCIA...
+                </div>
+
+                <div class="loading-bar">
+                    <div></div>
+                </div>
+
+            </div>
+
+
+            <div id="future-result" class="future-result hidden">
+
+                <span class="result-label">
+                    RESULTADO:
+                </span>
+
+                <h3>
+                    MAIS UMA SAÍDA.
+                </h3>
+
+                <p>
+                    Mais algumas risadas.<br>
+                    Provavelmente mais fotos.
+                </p>
+
+                <p>
+                    E alguém vai continuar fingindo<br>
+                    que não está gostando tanto assim.
+                </p>
+
+                <button class="next-button" onclick="showFinal()">
+                    VER RESULTADO FINAL
+                    →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         TELA 6 - FINAL
+    ====================================================== -->
+
+    <section id="final" class="screen final-screen">
+
+        <div class="final-container">
+
+            <div class="heart">
+                ❤️
+            </div>
+
+            <span class="section-tag">
+                ARQUIVO #024 / OBSERVAÇÃO FINAL
+            </span>
+
+            <h2>
+                MAS FALANDO<br>
+                <span>SÉRIO...</span>
+            </h2>
+
+            <div class="final-message">
+
+                <p>
+                    Eu gosto de estar vivendo isso com você. ❤️
+                </p>
+
+                <p>
+                    Então achei que seria legal guardar
+                    algumas dessas pequenas coisas aqui.
+                </p>
+
+            </div>
+
+            <button class="main-button" onclick="showGallery()">
+                CONTINUAR VIVENDO A HISTÓRIA
+                →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         TELA 7 - GALERIA
+    ====================================================== -->
+
+    <section id="gallery" class="screen gallery-screen">
+
+        <div class="gallery-container">
+
+            <span class="section-tag">
+                ARQUIVO #024 / REGISTROS
+            </span>
+
+            <h2>
+                ALGUMAS<br>
+                <span>MEMÓRIAS</span>
+            </h2>
+
+            <p class="gallery-intro">
+                Algumas coisas simplesmente merecem ser guardadas.
+            </p>
+
+
+            <div class="gallery-grid">
+
+                <div class="gallery-photo">
+                    <img src="fotos/foto1.jpg" alt="Memória 01">
+                </div>
+
+                <div class="gallery-photo">
+                    <img src="fotos/foto2.jpg" alt="Memória 02">
+                </div>
+
+                <div class="gallery-photo">
+                    <img src="fotos/foto3.jpg" alt="Memória 03">
+                </div>
+
+                <div class="gallery-photo">
+                    <img src="fotos/foto4.jpg" alt="Memória 04">
+                </div>
+
+            </div>
+
+
+            <div class="continue">
+
+                <div class="continue-line"></div>
+
+                <h3>
+                    CONTINUA...
+                </h3>
+
+                <p>
+                    Arquivo ainda em investigação.
+                </p>
+
+                <div class="continue-line"></div>
+
+                <span class="small-heart">
+                    ❤️
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
